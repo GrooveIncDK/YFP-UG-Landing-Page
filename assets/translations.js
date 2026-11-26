@@ -22,8 +22,8 @@ window.YFP_LANGS = [
   },
   {
     "code": "sw",
-    "flag": "🇰🇪",
-    "flagSrc": "./assets/flags/ke.svg",
+    "flag": "🇺🇬",
+    "flagSrc": "./assets/flags/ug.svg",
     "native": "Kiswahili",
     "english": "Swahili",
     "rtl": false
